@@ -1,0 +1,30 @@
+# Environment — NEVER commit secrets
+.env
+*.env.local
+
+# Backend
+backend/target/
+backend/.mvn/
+*.class
+*.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
